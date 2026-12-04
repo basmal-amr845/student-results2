@@ -1,0 +1,50 @@
+body {
+    background: #fdf2f6;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: #3a2147;
+}
+
+h1 { color: #6f3a8f; font-weight: 700; }
+h2 { font-size: 1.2rem; font-weight: 700; margin-bottom: 1rem; }
+
+.main-container { max-width: 760px; padding-bottom: 3rem; }
+
+.custom-card {
+    border: none;
+    border-radius: 14px;
+    padding: 1.4rem;
+    margin-bottom: 1.2rem;
+    box-shadow: 0 3px 12px rgba(111, 58, 143, 0.12);
+}
+
+.form-control:focus {
+    border-color: #8a4fd0;
+    box-shadow: 0 0 0 0.2rem rgba(138, 79, 208, 0.2);
+}
+
+.btn-main { background: #8a4fd0; color: #fff; }
+.btn-main:hover { background: #6d36b3; color: #fff; }
+.btn-mercy { background: #f6c9dc; color: #3a2147; }
+.btn-mercy:hover { background: #f0b3cd; color: #3a2147; }
+
+#errorMessage {
+    margin-top: 1rem;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    background: #fde0e4;
+    color: #b02a3f;
+    font-weight: 600;
+}
+#errorMessage:empty { display: none; }
+
+.student-item { border-inline-start: 5px solid #ccc; }
+.student-item.pass { border-inline-start-color: #4fb98a; }
+.student-item.mercy { border-inline-start-color: #e3a52b; }
+.student-item.fail { border-inline-start-color: #e0566c; }
+
+.badge-level { font-size: 0.85rem; color: #6f5a7a; }
+
+@media (max-width: 480px) {
+    .custom-card { padding: 1rem; }
+}
+.boosted { color: #1f8a5b; }
